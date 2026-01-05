@@ -1,49 +1,50 @@
-# 📦 Inventory Backorders Prediction using ANN (Supply Chain Optimization)
+# 📦 Supply Chain Optimization using ANN
+## Inventory Backorders Prediction
 
-End-to-end machine learning pipeline to predict **inventory backorders** using **Artificial Neural Networks (ANN)** on highly imbalanced supply chain data.
+This repository presents an **overview** of an end-to-end machine learning project focused on **predicting inventory backorders** using **Artificial Neural Networks (ANN)** in a supply chain context.
 
-## 📄 Paper
-The research paper is included here:
-`docs/Inventory_Backorders_Prediction_Using_DNN.pdf`
+The project addresses real-world challenges such as **highly imbalanced data**, **demand uncertainty**, and **inventory risk prediction**, with the goal of improving decision-making and reducing backorder situations.
 
-## 🧭 Project Pipeline
-1. **Data Analysis & Preprocessing**
-2. **Random Under Sampling (RUS)**
-3. **Grid Search (Hyperparameter Tuning)**
-4. **Model Building & Training**
-5. **Evaluation & Results**
+---
 
-> Note: Deployment was implemented locally (Django), but is not published in this public repository.
+## 📄 Research Paper
+The full research paper is available here:
 
-## 🧠 Method Summary
-- Dataset: Kaggle "Can You Predict Product Backorders?"
-- Class imbalance handled using sampling strategies (RUS / ROS / ROS-RUS)
-- Hyperparameter tuning via grid search
-- Evaluation using ROC AUC and confusion matrices
+📘 **Inventory Backorders Prediction Using Deep Neural Networks**  
+📁 `docs/Inventory_Backorders_Prediction_Using_DNN.pdf`
 
-## 📂 Repository Structure
-- `1_Data_Analysis_And_Preprocessing/` — EDA + preprocessing
-- `2_Random_Under_Sampling/` — RUS dataset creation
-- `3_Grid_Search/` — tuning hidden layers, activation, optimizer, batch/epochs
-- `4_Model_Building_And_Training/` — final ANN training
-- `5_Evaluation_And_Results/` — evaluation notebooks and results
-- `docs/` — paper
-- `data/` — placeholder (dataset not committed)
+---
 
-## ▶ How to Run
+## 🧠 Project Highlights
+- Artificial Neural Network (ANN) for backorder prediction
+- Highly imbalanced real-world inventory dataset
+- Imbalance handling techniques:
+  - Random Under Sampling (RUS)
+  - Random Over Sampling (ROS)
+  - Hybrid ROS–RUS
+- Hyperparameter tuning using Grid Search
+- Model evaluation using **ROC AUC** and **confusion matrices**
+- Local deployment using **Django** (not public)
 
-### 1) Setup (Python + Jupyter)
-Recommended: Python 3.10+
+---
 
-```bash
-# Create a virtual environment
-python -m venv .venv
+## 🧭 Methodology Overview
+1. Data analysis and preprocessing  
+2. Dataset balancing (RUS / ROS / ROS–RUS)  
+3. Hyperparameter optimization  
+4. ANN model training  
+5. Performance evaluation  
 
-# Activate it (Windows)
-.venv\Scripts\activate
+---
 
-# Activate it (Mac/Linux)
-source .venv/bin/activate
+## 🔐 Repository Scope
+This **public repository is intentionally limited** to documentation and project overview.
 
-# Install dependencies (includes Jupyter)
-pip install -r requirements.txt
+📌 The **full implementation** (code, notebooks, trained models, deployment) is kept **private** and can be shared **upon request** for academic or professional review.
+
+---
+
+## 👤 Author
+**Youssef AZIZI**  
+Data & AI Engineer  
+Artificial Intelligence • Machine Learning • Supply Chain Optimization
